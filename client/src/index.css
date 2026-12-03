@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@keyframes waterFlow {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 0 24px;
+  }
+}
+
+.animate-water-stream {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #38bdf8 0px,
+    #38bdf8 8px,
+    #0284c7 8px,
+    #0284c7 16px
+  );
+  background-size: 100% 24px;
+  animation: waterFlow 0.35s linear infinite;
+}
