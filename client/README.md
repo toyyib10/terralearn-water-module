@@ -2,8 +2,7 @@
 
 An interactive web module that teaches children why turning off the tap while brushing matters, paired with a facilitator dashboard to track learner progress.
 
-- **Live Demo:** `<your-render-frontend-url>`
-- **API Health Check:** `<your-render-backend-url>/api/health`
+- **Live Demo:** `https://terralearn-water-module.onrender.com`
   *(Hosted on Render's free tier; the first request may take ~30 seconds to wake up.)*
 
 ## What This App Does
